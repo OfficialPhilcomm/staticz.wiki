@@ -23,4 +23,5 @@ If you instead want to nest elements inside the link, you can use `= link <path>
 To generate a javascript script source tag, use `= javascript <path>`.
 
 ## Inline SVG
-To put an svg into the html, you can use `= inline_svg <path>`
+The path to this one works a bit different. If the file is in `src/img/test.svg`, the path is `img/test.svg`.
+To put the svg into the html, you can use `= inline_svg <path>`.
