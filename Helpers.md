@@ -6,8 +6,9 @@ You can see all generated paths using `$ staticz manifest`
 
 ## Render
 If you want to include the partial `src/nav.haml` in your `index.haml`, you can just use `= render "nav"`. You can also instead use a symbol.
+You can also pass locals, like `= render "nav", locals: {foo: "bar"}`.
 
-Note: you don't have to parts that you render in the manifest to avoid creating seperate html files for them. Parts will just be rendered into the view they are called from.
+Note: you don't have to parts that you render in the manifest to avoid creating seperate `html` files for them. Parts will just be rendered into the view they are called from.
 
 ## Stylesheets
 An easy way to include a stylesheet in the html file is to put `= stylesheet <path>` into the haml head.
@@ -25,3 +26,8 @@ To generate a javascript script source tag, use `= javascript <path>`.
 ## Inline SVG
 The path to this one works a bit different. If the file is in `src/img/test.svg`, the path is `img/test.svg`.
 To put the svg into the html, you can use `= inline_svg <path>`.
+
+## Environment
+There are two helper methods that help you to determine which environment you are on.
+When running the app in server mode (`staticz server`), `development?` will be true.
+Running `staticz build` will result in `production?` to be true.
