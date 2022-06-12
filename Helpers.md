@@ -1,3 +1,13 @@
+# Table of content
+- [Table of content](#table-of-content)
+- [Resource paths](#resource-paths)
+- [Render](#render)
+- [Stylesheets](#stylesheets)
+- [Links](#links)
+- [Javascript](#javascript)
+- [Inline SVG](#inline-svg)
+- [Environment](#environment)
+
 # Resource paths
 Much like rails, every resource generates a path for you to use. For example `src/styles/main.sass` will generate `styles_main_path`.
 You can see all generated paths using `$ staticz manifest`
